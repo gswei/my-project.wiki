@@ -1,5 +1,9 @@
 # 自己总结的命令
 
+dos 文件转  unix
+dos2unix  xxfile
+vi xxfile   输入:set ff=unix    wq
+
 
  主机乱码
 export  Langues= ' gb180 '
